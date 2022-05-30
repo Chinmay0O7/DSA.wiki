@@ -1,11 +1,11 @@
 # 1.Insert a Node at the Tail of a Linked List
 
 SinglyLinkedListNode {
- *     int data;
- *     SinglyLinkedListNode* next;
- * };
- *
- */
+     int data;
+      SinglyLinkedListNode* next;
+  };
+ 
+ /
 SinglyLinkedListNode* insertNodeAtTail(SinglyLinkedListNode* head, int data) 
 {
     SinglyLinkedListNode* temp = create_singly_linked_list_node(data);
