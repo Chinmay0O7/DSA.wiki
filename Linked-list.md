@@ -1,25 +1,41 @@
 # 1.Insert a Node at the Tail of a Linked List
 
-*SinglyLinkedListNode {
- *    int data;
- *    SinglyLinkedListNode* next;
-  *};
- *
+SinglyLinkedListNode {
+   
+int data;
+   
+  SinglyLinkedListNode* next;
+  
+};
  
-*/
-*SinglyLinkedListNode* insertNodeAtTail(SinglyLinkedListNode* head, int data) 
-*{
- *   SinglyLinkedListNode* temp = create_singly_linked_list_node(data);
-  *  if(head==NULL)
-   *     return temp;
-    *SinglyLinkedListNode* cur = head;
-    *while(cur->next!=NULL)
-*        cur = cur->next;
- *   cur->next = temp;
-  *  return head;
+ 
+/
+
+SinglyLinkedListNode* insertNodeAtTail(SinglyLinkedListNode* head, int data) 
+
+{
+
+    SinglyLinkedListNode* temp = create_singly_linked_list_node(data);
+
+    if(head==NULL)
+
+        return temp;
+
+    SinglyLinkedListNode* cur = head;
+
+    while(cur->next!=NULL)
+
+       cur = cur->next;
+
+    cur->next = temp;
+
+   return head;
+
 }
 
+
 # 2.  Insert a node at a specific position in a linked list
+
 
  SinglyLinkedListNode {
  *     int data;
